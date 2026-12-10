@@ -3,7 +3,8 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby "3.4.12"
 
-gem "nokogiri", "1.19.4"
+# Testing a fork that fixes building the vendored libgumbo on OpenBSD.
+gem "nokogiri", git: "https://github.com/mgriffin/nokogiri", tag: "v1.19.7.1"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0"
 
